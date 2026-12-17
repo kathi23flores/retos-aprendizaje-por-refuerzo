@@ -1,0 +1,13 @@
+{
+  "entorno": "MountainCar-v0",
+  "episodios_entrenamiento": 8000,
+  "bins": "32x32",
+  "alpha": 0.15,
+  "gamma": 0.99,
+  "escala_potencial": 200.0,
+  "seed": 0,
+  "media_eval_con_shaping": -127.11,
+  "media_eval_sin_shaping": -152.85,
+  "criterio": "media de recompensa original > -130 en 100 episodios consecutivos",
+  "criterio_cumplido": true
+}

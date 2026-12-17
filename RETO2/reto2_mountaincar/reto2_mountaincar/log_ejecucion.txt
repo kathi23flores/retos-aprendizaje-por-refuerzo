@@ -1,0 +1,75 @@
+
+=== Entrenando agente CON SHAPING ===
+[CON shaping] ep   250 | eps=0.96 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     1s
+[CON shaping] ep   500 | eps=0.91 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     2s
+[CON shaping] ep   750 | eps=0.87 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     4s
+[CON shaping] ep  1000 | eps=0.82 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     7s
+[CON shaping] ep  1250 | eps=0.78 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     8s
+[CON shaping] ep  1500 | eps=0.73 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     9s
+[CON shaping] ep  1750 | eps=0.69 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |    10s
+[CON shaping] ep  2000 | eps=0.64 | train(50)= -200.0 | eval greedy(100)= -137.8 | mejor= -137.8 |    12s
+[CON shaping] ep  2250 | eps=0.60 | train(50)= -199.9 | eval greedy(100)= -130.4 | mejor= -130.4 |    13s
+[CON shaping] ep  2500 | eps=0.55 | train(50)= -198.4 | eval greedy(100)= -130.6 | mejor= -130.4 |    15s
+[CON shaping] ep  2750 | eps=0.51 | train(50)= -196.3 | eval greedy(100)= -138.4 | mejor= -130.4 |    16s
+[CON shaping] ep  3000 | eps=0.46 | train(50)= -190.5 | eval greedy(100)= -131.9 | mejor= -130.4 |    18s
+[CON shaping] ep  3250 | eps=0.42 | train(50)= -181.1 | eval greedy(100)= -138.7 | mejor= -130.4 |    20s
+[CON shaping] ep  3500 | eps=0.38 | train(50)= -185.7 | eval greedy(100)= -135.0 | mejor= -130.4 |    21s
+[CON shaping] ep  3750 | eps=0.33 | train(50)= -179.6 | eval greedy(100)= -141.4 | mejor= -130.4 |    23s
+[CON shaping] ep  4000 | eps=0.29 | train(50)= -174.6 | eval greedy(100)= -140.7 | mejor= -130.4 |    25s
+[CON shaping] ep  4250 | eps=0.24 | train(50)= -178.0 | eval greedy(100)= -146.4 | mejor= -130.4 |    27s
+[CON shaping] ep  4500 | eps=0.20 | train(50)= -184.2 | eval greedy(100)= -173.9 | mejor= -130.4 |    28s
+[CON shaping] ep  4750 | eps=0.15 | train(50)= -188.0 | eval greedy(100)= -157.2 | mejor= -130.4 |    30s
+[CON shaping] ep  5000 | eps=0.11 | train(50)= -189.1 | eval greedy(100)= -200.0 | mejor= -130.4 |    31s
+[CON shaping] ep  5250 | eps=0.06 | train(50)= -189.9 | eval greedy(100)= -200.0 | mejor= -130.4 |    33s
+[CON shaping] ep  5500 | eps=0.02 | train(50)= -192.9 | eval greedy(100)= -145.1 | mejor= -130.4 |    35s
+[CON shaping] ep  5750 | eps=0.00 | train(50)= -179.7 | eval greedy(100)= -200.0 | mejor= -130.4 |    37s
+[CON shaping] ep  6000 | eps=0.00 | train(50)= -189.2 | eval greedy(100)= -197.7 | mejor= -130.4 |    39s
+[CON shaping] ep  6250 | eps=0.00 | train(50)= -179.2 | eval greedy(100)= -200.0 | mejor= -130.4 |    41s
+[CON shaping] ep  6500 | eps=0.00 | train(50)= -179.6 | eval greedy(100)= -174.2 | mejor= -130.4 |    43s
+[CON shaping] ep  6750 | eps=0.00 | train(50)= -175.4 | eval greedy(100)= -195.1 | mejor= -130.4 |    44s
+[CON shaping] ep  7000 | eps=0.00 | train(50)= -183.5 | eval greedy(100)= -191.9 | mejor= -130.4 |    46s
+[CON shaping] ep  7250 | eps=0.00 | train(50)= -178.5 | eval greedy(100)= -184.3 | mejor= -130.4 |    47s
+[CON shaping] ep  7500 | eps=0.00 | train(50)= -193.5 | eval greedy(100)= -200.0 | mejor= -130.4 |    49s
+[CON shaping] ep  7750 | eps=0.00 | train(50)= -199.2 | eval greedy(100)= -200.0 | mejor= -130.4 |    51s
+[CON shaping] ep  8000 | eps=0.00 | train(50)= -198.5 | eval greedy(100)= -200.0 | mejor= -130.4 |    53s
+--> Evaluación final con_shaping: media=-127.11 | mejor=-85 | peor=-200 | éxitos(meta)=91/100
+
+=== Entrenando agente SIN SHAPING ===
+[SIN shaping] ep   250 | eps=0.96 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     1s
+[SIN shaping] ep   500 | eps=0.91 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     2s
+[SIN shaping] ep   750 | eps=0.87 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     3s
+[SIN shaping] ep  1000 | eps=0.82 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     5s
+[SIN shaping] ep  1250 | eps=0.78 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     6s
+[SIN shaping] ep  1500 | eps=0.73 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     7s
+[SIN shaping] ep  1750 | eps=0.69 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     8s
+[SIN shaping] ep  2000 | eps=0.64 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |     9s
+[SIN shaping] ep  2250 | eps=0.60 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |    10s
+[SIN shaping] ep  2500 | eps=0.55 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |    12s
+[SIN shaping] ep  2750 | eps=0.51 | train(50)= -200.0 | eval greedy(100)= -200.0 | mejor= -200.0 |    13s
+[SIN shaping] ep  3000 | eps=0.46 | train(50)= -200.0 | eval greedy(100)= -169.8 | mejor= -169.8 |    14s
+[SIN shaping] ep  3250 | eps=0.42 | train(50)= -198.1 | eval greedy(100)= -149.9 | mejor= -149.9 |    15s
+[SIN shaping] ep  3500 | eps=0.38 | train(50)= -199.5 | eval greedy(100)= -188.2 | mejor= -149.9 |    17s
+[SIN shaping] ep  3750 | eps=0.33 | train(50)= -197.7 | eval greedy(100)= -183.9 | mejor= -149.9 |    18s
+[SIN shaping] ep  4000 | eps=0.29 | train(50)= -199.3 | eval greedy(100)= -190.7 | mejor= -149.9 |    19s
+[SIN shaping] ep  4250 | eps=0.24 | train(50)= -197.2 | eval greedy(100)= -177.4 | mejor= -149.9 |    21s
+[SIN shaping] ep  4500 | eps=0.20 | train(50)= -196.7 | eval greedy(100)= -180.2 | mejor= -149.9 |    22s
+[SIN shaping] ep  4750 | eps=0.15 | train(50)= -195.8 | eval greedy(100)= -196.2 | mejor= -149.9 |    23s
+[SIN shaping] ep  5000 | eps=0.11 | train(50)= -199.3 | eval greedy(100)= -199.3 | mejor= -149.9 |    25s
+[SIN shaping] ep  5250 | eps=0.06 | train(50)= -180.1 | eval greedy(100)= -182.2 | mejor= -149.9 |    27s
+[SIN shaping] ep  5500 | eps=0.02 | train(50)= -177.6 | eval greedy(100)= -197.5 | mejor= -149.9 |    29s
+[SIN shaping] ep  5750 | eps=0.00 | train(50)= -192.4 | eval greedy(100)= -198.2 | mejor= -149.9 |    31s
+[SIN shaping] ep  6000 | eps=0.00 | train(50)= -177.5 | eval greedy(100)= -171.6 | mejor= -149.9 |    32s
+[SIN shaping] ep  6250 | eps=0.00 | train(50)= -178.7 | eval greedy(100)= -184.4 | mejor= -149.9 |    34s
+[SIN shaping] ep  6500 | eps=0.00 | train(50)= -180.0 | eval greedy(100)= -182.2 | mejor= -149.9 |    36s
+[SIN shaping] ep  6750 | eps=0.00 | train(50)= -166.1 | eval greedy(100)= -160.5 | mejor= -149.9 |    37s
+[SIN shaping] ep  7000 | eps=0.00 | train(50)= -197.9 | eval greedy(100)= -189.3 | mejor= -149.9 |    39s
+[SIN shaping] ep  7250 | eps=0.00 | train(50)= -189.7 | eval greedy(100)= -189.9 | mejor= -149.9 |    40s
+[SIN shaping] ep  7500 | eps=0.00 | train(50)= -188.6 | eval greedy(100)= -195.6 | mejor= -149.9 |    41s
+[SIN shaping] ep  7750 | eps=0.00 | train(50)= -180.6 | eval greedy(100)= -194.6 | mejor= -149.9 |    43s
+[SIN shaping] ep  8000 | eps=0.00 | train(50)= -165.7 | eval greedy(100)= -153.7 | mejor= -149.9 |    44s
+--> Evaluación final sin_shaping: media=-152.85 | mejor=-128 | peor=-172 | éxitos(meta)=100/100
+
+======================================================================
+CRITERIO DE ÉXITO (> -130 en 100 episodios): CUMPLIDO ✔  (media = -127.11)
+Resultados guardados en: /home/claude/reto2_mountaincar/resultados
+======================================================================

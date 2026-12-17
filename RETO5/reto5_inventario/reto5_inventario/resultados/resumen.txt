@@ -1,0 +1,12 @@
+RESULTADOS - Reto 5: Gestión dinámica de inventario (PPO vs (s,S))
+Episodios de evaluación: 200 | horizonte: 90 días
+Política (s,S) óptima encontrada: (s=24, S=42)
+
+Política           Beneficio medio     Desv.  Nivel servicio
+PPO                        1446.63     78.94           98.9%
+(s,S) optimizada           1519.55     66.85           97.3%
+Aleatoria                   244.99    220.71           99.0%
+No pedir                   -606.89     25.48            2.8%
+
+Diferencia pareada PPO - (s,S): -72.92  (IC 95 %: [-78.81, -67.04])
+Conclusión: la política (s,S) supera significativamente a PPO (pruebe más pasos con --timesteps).

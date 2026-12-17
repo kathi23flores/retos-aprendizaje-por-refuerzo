@@ -1,0 +1,4 @@
+gymnasium>=1.0
+numpy
+matplotlib
+pygame   # solo necesario para --render (ventana visual)
